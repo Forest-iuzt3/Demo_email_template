@@ -1,0 +1,40 @@
+[
+  {
+    "email": "hngo0131@gmail.com",
+    "student_name": "Nguyễn Đức Sơn Tùng",
+    "class_name": "A0131",
+    "semester": "Học kì 1",
+    "teacher_name": "Thầy Nguyễn Văn Tèo",
+    "report_date":"17-1-2026",
+    "school_name": "THPT Mạc Đĩnh Chi",
+    "detailed_report_link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1",
+    "advice":"Cần làm bài nhanh hơn nhưng vẫn đảm bảo đúng, đẹp",
+    "student_image": "https://lh3.googleusercontent.com/a-/ALV-UjXC8zqU5bxQVx3FHQKlWmnn0vS5oSiIQwjw7MrcERVSEtumShLhRA=s32-c.jpg",
+    "subjects": [
+      {
+        "subject": "Hóa học",
+        "mid_term": 7.5,
+        "final": 8.0,
+        "average": 7.75,
+        "comment": "Điểm tạm ổn"
+      },
+      {
+        "subject": "Tin",
+        "mid_term": 9.0,
+        "final": 8.5,
+        "average": 8.75,
+        "comment": "Học lực ổn định"
+      },
+      {
+        "subject": "Văn",
+        "mid_term": 8.5,
+        "final": 7.5,
+        "average": 8.0,
+        "comment": "Học lực ổn định"
+      }
+    ],
+    "gpa": 8.167,
+    "general_comment": "Cố gắng không để rớt phong độ",
+    "google_map_link":"https://www.google.com/maps/place/275+Nguy%E1%BB%85n+V%C4%83n+%C4%90%E1%BA%ADu,+ph%C6%B0%E1%BB%9Dng+11,+B%C3%ACnh+Th%E1%BA%A1nh,+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh/@10.8204669,106.6893312,15z/data=!4m5!3m4!1s0x317528e962682287:0xb40b8ddfe7593e6!8m2!3d10.8148339!4d106.6939112?entry=ttu&g_ep=EgoyMDI1MTIwMi4wIKXMDSoASAFQAw%3D%3D"
+  }
+]
